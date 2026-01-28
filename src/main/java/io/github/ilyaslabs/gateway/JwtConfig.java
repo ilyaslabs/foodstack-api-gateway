@@ -1,4 +1,4 @@
-package io.github.ilyaslabs.foodstack.gateway;
+package io.github.ilyaslabs.gateway;
 
 import lombok.Data;
 import org.springframework.boot.context.properties.ConfigurationProperties;

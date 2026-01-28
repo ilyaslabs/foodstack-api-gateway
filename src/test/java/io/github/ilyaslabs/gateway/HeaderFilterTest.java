@@ -1,4 +1,4 @@
-package io.github.ilyaslabs.foodstack.gateway;
+package io.github.ilyaslabs.gateway;
 
 import io.github.ilyaslabs.foodstack.security.guard.SecurityHeaders;
 import org.junit.jupiter.api.Test;

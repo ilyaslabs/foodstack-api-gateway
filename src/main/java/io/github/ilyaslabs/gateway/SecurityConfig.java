@@ -1,4 +1,4 @@
-package io.github.ilyaslabs.foodstack.gateway;
+package io.github.ilyaslabs.gateway;
 
 import com.nimbusds.jose.jwk.JWKSet;
 import com.nimbusds.jose.jwk.RSAKey;

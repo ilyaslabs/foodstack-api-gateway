@@ -1,4 +1,4 @@
-package io.github.ilyaslabs.foodstack.gateway;
+package io.github.ilyaslabs.gateway;
 
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Configuration;

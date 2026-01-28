@@ -1,4 +1,4 @@
-package io.github.ilyaslabs.foodstack.gateway;
+package io.github.ilyaslabs.gateway;
 
 import io.github.ilyaslabs.foodstack.security.guard.JwtConstants;
 import io.github.ilyaslabs.foodstack.security.guard.SecurityHeaders;
@@ -7,16 +7,12 @@ import org.springframework.cloud.gateway.filter.GlobalFilter;
 import org.springframework.core.annotation.Order;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.server.reactive.ServerHttpRequest;
-import org.springframework.security.core.context.ReactiveSecurityContextHolder;
-import org.springframework.security.core.context.SecurityContext;
-import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.security.oauth2.server.resource.authentication.JwtAuthenticationToken;
 import org.springframework.stereotype.Component;
 import org.springframework.web.server.ServerWebExchange;
 import reactor.core.publisher.Mono;
 
 import java.util.Arrays;
-import java.util.Optional;
 
 /**
  * A global filter for processing HTTP requests in a Spring Cloud Gateway application.
@@ -62,6 +58,6 @@ class HeaderFilter implements GlobalFilter {
                                 .header(SecurityHeaders.X_USER_ID.getName(), jwt.getSubject())
                 ).switchIfEmpty(Mono.just(request));
 
-        return builderMono.flatMap(ex -> chain.filter(exchange.mutate().request(request.build()).build()));
+        return builderMono.flatMap(_ -> chain.filter(exchange.mutate().request(request.build()).build()));
     }
 }

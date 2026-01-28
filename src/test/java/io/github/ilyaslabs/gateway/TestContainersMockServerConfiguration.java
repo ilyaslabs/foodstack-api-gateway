@@ -1,4 +1,4 @@
-package io.github.ilyaslabs.foodstack.gateway;
+package io.github.ilyaslabs.gateway;
 
 import org.mockserver.client.MockServerClient;
 import org.springframework.boot.test.context.TestConfiguration;
