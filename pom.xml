@@ -21,7 +21,7 @@
 
     <properties>
         <revision>1.0-SNAPSHOT</revision>
-        <security-guard.version>1.0-SNAPSHOT</security-guard.version>
+        <security-guard.version>1.0.0</security-guard.version>
     </properties>
 
     <dependencies>
@@ -76,7 +76,7 @@
             <scope>annotationProcessor</scope>
         </dependency>
         <dependency>
-            <groupId>io.github.ilyaslabs.foodstack</groupId>
+            <groupId>io.github.ilyaslabs</groupId>
             <artifactId>security-guard</artifactId>
             <version>${security-guard.version}</version>
             <exclusions>

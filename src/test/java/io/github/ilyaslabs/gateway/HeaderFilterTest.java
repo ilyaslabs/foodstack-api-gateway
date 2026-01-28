@@ -1,6 +1,6 @@
 package io.github.ilyaslabs.gateway;
 
-import io.github.ilyaslabs.foodstack.security.guard.SecurityHeaders;
+import io.github.ilyaslabs.microservice.security.guard.SecurityHeaders;
 import org.junit.jupiter.api.Test;
 import org.mockserver.client.MockServerClient;
 import org.springframework.beans.factory.annotation.Autowired;

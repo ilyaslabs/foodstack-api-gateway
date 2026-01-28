@@ -1,7 +1,7 @@
 package io.github.ilyaslabs.gateway;
 
-import io.github.ilyaslabs.foodstack.security.guard.JwtConstants;
-import io.github.ilyaslabs.foodstack.security.guard.SecurityHeaders;
+import io.github.ilyaslabs.microservice.security.guard.JwtConstants;
+import io.github.ilyaslabs.microservice.security.guard.SecurityHeaders;
 import org.springframework.cloud.gateway.filter.GatewayFilterChain;
 import org.springframework.cloud.gateway.filter.GlobalFilter;
 import org.springframework.core.annotation.Order;
