@@ -46,7 +46,7 @@ class SecurityConfig {
 
     @Bean
     public JwtEncoder jwtEncoder(RsaKeyProperties rsaKeyProperties) {
-        RSAKey rsaKey = new RSAKey.Builder(rsaKeyProperties.getRsaPublicKey()).privateKey(rsaKeyProperties.getRsaPrivateKey()).build();
+        RSAKey rsaKey = new RSAKey.Builder(rsaKeyProperties.getRsaPublicKey()).build();
         ImmutableJWKSet<SecurityContext> securityContextImmutableJWKSet = new ImmutableJWKSet<>(new JWKSet(rsaKey));
         return new NimbusJwtEncoder(securityContextImmutableJWKSet);
     }

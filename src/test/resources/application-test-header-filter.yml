@@ -2,13 +2,6 @@ spring:
   cloud:
     discovery:
       enabled: false
-    gateway:
-      server:
-        webflux:
-          discovery:
-            locator:
-              lower-case-service-id: true
-              enabled: false
 
 security:
   jwt:
